@@ -1,29 +1,16 @@
-<script type="module">
-  // Import the functions you need from the SDKs you need
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-analytics.js";
-  // TODO: Add SDKs for Firebase products that you want to use
-  // https://firebase.google.com/docs/web/setup#available-libraries
+const firebaseConfig = {
+  apiKey: "AIzaSyCnSPkJAJJ8rxZthkU8u8St2fd_lf3FvsA",
+  authDomain: "mutiara-mandiri.firebaseapp.com",
+  projectId: "mutiara-mandiri",
+  storageBucket: "mutiara-mandiri.appspot.com",
+  messagingSenderId: "547055307222",
+  appId: "1:547055307222:web:26ad7b7b993e358e777c77"
+};
 
-  // Your web app's Firebase configuration
-  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-  const firebaseConfig = {
-    apiKey: "AIzaSyCnSPkJAJJ8rxZthkU8u8St2fd_lf3FvsA",
-    authDomain: "mutiara-mandiri.firebaseapp.com",
-    projectId: "mutiara-mandiri",
-    storageBucket: "mutiara-mandiri.firebasestorage.app",
-    messagingSenderId: "547055307222",
-    appId: "1:547055307222:web:26ad7b7b993e358e777c77",
-    measurementId: "G-TVTZFZDZQ0"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
-</script>
-
-firebase.initializeApp(firebaseConfig);
-const db = firebase.firestore();
+// TEST BUTTON
+document.querySelector(".post-btn").addEventListener("click", () => {
+  alert("Tombol jalan!");
+});
 
 // MODAL
 function openUpload(){
@@ -131,4 +118,4 @@ let playing=false;
 function toggleMusic(){
 playing ? music.pause() : music.play();
 playing=!playing;
-}
+                               }
