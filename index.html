@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMP MUTIARA MANDIRI</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+<div class="logo">SMP MUTIARA <span>MANDIRI</span></div>
+<div class="nav-right">
+<button onclick="openUpload()">Post</button>
+<button onclick="toggleMusic()">Music</button>
+</div>
+</header>
+
+<section class="hero">
+<h1>Our Story Lives Here</h1>
+<p>Every memory has a place.</p>
+</section>
+
+<main id="feed" class="feed"></main>
+
+<!-- MODAL -->
+<div id="uploadModal" class="modal">
+<div class="modal-content">
+<h3>Create Memory</h3>
+<input id="username" placeholder="Your name">
+<textarea id="caption" placeholder="Write your memory..."></textarea>
+<input type="file" id="file">
+<button onclick="uploadPost()">Post</button>
+<button onclick="closeUpload()">Cancel</button>
+</div>
+</div>
+
+<audio id="music" loop>
+<source src="https://www.bensound.com/bensound-music/bensound-slowmotion.mp3">
+</audio>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
